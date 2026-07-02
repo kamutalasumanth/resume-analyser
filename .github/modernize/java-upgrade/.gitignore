@@ -1,0 +1,12 @@
+target/
+.idea/
+.vscode/
+*.class
+*.log
+
+node_modules/
+dist/
+
+.env
+
+application-local.properties
